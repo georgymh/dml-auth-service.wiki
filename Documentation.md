@@ -1,0 +1,1 @@
+To access the documentation of this service, access the admin panel with valid credentials (see Trello's "IMPORTANT" list) and then go to https://eauth.dataagora.com/docs/.
